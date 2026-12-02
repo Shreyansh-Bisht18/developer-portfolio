@@ -15,11 +15,8 @@
 
 
 | Repository | Description | Tech Stack | Status |
-
 |------------|-------------|------------|--------|
-
 | [cse103-lab-LAB3](https://github.com/Shreyansh-Bisht18/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-
 | [developer-portfolio](https://github.com/Shreyansh-Bisht18/developer-portfolio) | This portfolio index | Markdown | Active |
 
 
